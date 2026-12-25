@@ -1,0 +1,14 @@
+{
+  "name": "abyss-backend",
+  "version": "1.0.0",
+  "description": "Central real-time REST + WebSocket backend for Abyss Launcher (PC + Android + Companion Mod)",
+  "type": "module",
+  "license": "GPL-3.0",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test_cross_platform_sync.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
